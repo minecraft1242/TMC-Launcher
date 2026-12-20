@@ -1,9 +1,9 @@
 {
   "news": [
     {
-      "date": "20.12.2026",
       "title": "Скины Ely.by для двух сборок",
-      "body": "В разделе «Сборки» → «Серверы» появились B.O.P и The Harpy Express: Extended с пометкой Ely.by. Чтобы видеть скины друг друга, установите такую версию у каждого игрока. Скин ищется по игровому нику. При запросе Ely.by получает ники и IP клиента. Исходные сборки остались в каталоге."
+      "body": "В разделе «Сборки» → «Серверы» появились B.O.P и The Harpy Express: Extended с пометкой Ely.by. Чтобы видеть скины друг друга, установите такую версию у каждого игрока. Скин ищется по игровому нику. При запросе Ely.by получает ники и IP клиента. Исходные сборки остались в каталоге.",
+      "date": "20.12.2026"
     },
     {
       "date": "20.12.2026",
@@ -15,30 +15,46 @@
     {
       "name": "B.O.P",
       "description": "Minecraft 1.20.1   ·   Forge 47.4.20   ·   38 модов, 5 ресурспаков и 6 шейдеров. Включает официальную версию LR Tactical 0.4.3 с Modrinth.",
-      "sha256": "03612C950FCB9643A58BF3BD22AAAD72376B1C934FE0CC05CAF86BDB5F1EDCC1",
       "url": "https://raw.githubusercontent.com/minecraft1242/TMC-Launcher/main/packs/BOP-1.0.0.mrpack",
-      "server": ""
+      "sha256": "03612c950fcb9643a58bf3bd22aaad72376b1c934fe0cc05caf86bdb5f1edcc1",
+      "server": "",
+      "id": "bop",
+      "version": "1.0.0",
+      "signature": "Pq7+h4YhGf1CMvAH9i8XcIWqpqlYI0eW8l6berQe2dqSHl+uPasdp9fr3lWoDY+WDFJC5XBQiOIjSTkPgVpNuK68EOKUWU/FFZpIZGXa5JLhAz/ZiGFxGT77fPpS0dm98qCOFGv1v2VOmGSNHm6zA+75JY1GDhhYPSX7wM9EAUnO+++fgy2XEW6UytY4Rw1uYXEvyfB9+N4tjKPLQxFCbbRyGwRgZzD+6wlKsRNp1kRHHOnnSU8wRdLr5ZJPzWTZzMiMNi43okHnnP9H8SeEo7fqzPiiAR2duFJYqtbhB2E77Jp8Gr57Sj9nU14SKkX4VTIdmHSHQix2iB5v6/wmQZPZL1EHx3hQ0n9H+KaSh0NRtMwmwV5VneOeApPufD9kRRwuItxGc89XJJJKCwVSQBA/V+WkF+s8lA5MTzbboOlzKZUMNeqpjp/BFwISDaVCWVLUk07x3aNuBv6T4FP5p8xKriB6YxkRqo/CVm6eYN5Q9Y3MgpL41Rxzb63hn8lz",
+      "previous": []
     },
     {
       "name": "The Harpy Express: Extended",
       "description": "Minecraft 1.21.1   ·   Fabric 0.20.1   ·   49 модов и ресурспак Fresh Moves. Устанавливается отдельно от B.O.P.",
-      "sha256": "6270F5E8EE8D70FEF7A4D2BAD779A528311CE0CF33257B4A3CADE5FE95C96802",
+      "sha256": "6270f5e8ee8d70fef7a4d2bad779a528311ce0cf33257b4a3cade5fe95c96802",
       "url": "https://raw.githubusercontent.com/minecraft1242/TMC-Launcher/main/packs/The-Harpy-Express-Extended-1.0.0.mrpack",
-      "server": ""
+      "server": "",
+      "id": "harpy-extended",
+      "version": "1.0.0",
+      "signature": "45spUsH9KeLRy44O1UkQuN0gYE21Bh/4HXg0XQ3gTVn9efo7R1gjUknpf2M5+1C8a5BM/oeJPSz+10/TttYMpJPi1fS2zOYoRqzx5ZZM6utfObwWGHTqnJSHOKmk3QbDVXVlqR1rnE4Jdm2uSq4nUZQlVvp9Ha4vBWARA19g/oFSoXlBf2HQjM4nFW34SFZ4ljPU/NsDzsIE7tjvx8NLes0GyN1cLVdaV1MLS2Odq0/U7bsPy79sx6cvgywEI/zneQ2fQRy8TtVl4/8KJstY8pOd0CdP9LS9qpS2mOY9wjI88gWvUKXkfsjIfwJRG5+tHOSPWhEt9lO8aWV+lKGw6i7lVmr4Cg41485hN7Bl240K2sQ9vpExb6CSgriUIEllU51HkmdC38uaMoZKz68ucwH6OpP8cZdx6FTOPoYiBWMx0VMkPRawdaAb/Zfy2YMEiMvPN07G86ba/XuTds6rWskgp9BOFvEbAn9S828KxSgnUNn5X5pgrNjxgYWjAWA/",
+      "previous": []
     },
     {
       "name": "B.O.P · Ely.by",
       "description": "Minecraft 1.20.1   ·   Forge 47.4.20   ·   39 модов. Отдельная версия с CustomSkinLoader. Для показа скинов Ely.by у каждого зрителя должна быть совместимая настройка. При игре сервис получает IP вашего клиента и запрашиваемые ники. Вход в игру не меняется.",
-      "sha256": "064534254B5BE4925F33E270BAD042E0234D1321E8BB4F59AF4F3C412422BDAA",
+      "sha256": "064534254b5be4925f33e270bad042e0234d1321e8bb4f59af4f3c412422bdaa",
       "url": "https://raw.githubusercontent.com/minecraft1242/TMC-Launcher/main/packs/BOP-Ely-1.0.0.mrpack",
-      "server": ""
+      "server": "",
+      "id": "bop-ely",
+      "version": "1.0.0",
+      "signature": "EahUe79I446ByUza5bsd224Fsy4qq0oCyjk2+RwgdvUDx6l/xvfO2WZ1LOdA+qka+j/4qkyTtMuCKbubfHWldxL7476FwzH+E/BUgEtajdtNfnboys0b8+PMCUivXRrJVo4qzI4MF9bY1s9TF18Ivyqhb/8iVq+cnEYxVwF3PzcBrJndrPNJ5r0Yx0nwllSseh8mz743+BjtMON9RhU3O4FZUoPYWyfAk7hC34k+3r75BrhsK0btVcYnhCT6hKG7yPC62GrpbwXiZMtLcsbZqSSjmctiuvI9q3FWu8xOUQK+S+PeChiE6m+/PiiO0+WxlRIo/+l4DpsKDLJG7NtZPOD1OmDZ6d+cqm9Qr7nNRisSfj76UBOTIDJiWnXGWTqdxwCEWC8O4cxj0oH4ziAIRbesVWxOmWN4NfCipDVOLj41NWCnL6qx3w0n4z9GDkm7UcXC0LoWyYgCWa6jaABmIEPXJVpQxduE1S7nEJUxiuUBTym65RbV1g92KsVfRACp",
+      "previous": []
     },
     {
       "name": "The Harpy Express: Extended · Ely.by",
       "description": "Minecraft 1.21.1   ·   Fabric 0.20.1   ·   50 модов. Отдельная версия с CustomSkinLoader. Для показа скинов Ely.by у каждого зрителя должна быть совместимая настройка. При игре сервис получает IP вашего клиента и запрашиваемые ники. Вход в игру не меняется.",
-      "sha256": "CD60AD024A23F5B75272F4E72E7931E231576CBE8303E884DFB8CA894D30BDB1",
+      "sha256": "cd60ad024a23f5b75272f4e72e7931e231576cbe8303e884dfb8ca894d30bdb1",
       "url": "https://raw.githubusercontent.com/minecraft1242/TMC-Launcher/main/packs/The-Harpy-Express-Extended-Ely-1.0.0.mrpack",
-      "server": ""
+      "server": "",
+      "id": "harpy-extended-ely",
+      "version": "1.0.0",
+      "signature": "mXKeQeV+XtQbe/zTLHoe1jGNR4KVXDxxbywlHdPfVKxmgIJ/QTyNDvN/GvH3JFyZjzP5hoWBx4XRJatXZnTzzVOWcEm544K4kpSJCs1YOry1mW8eQgSrf+GL8mjrlfX6myzq+p4jcLGTl0pIYZXHft7UM94hbubOe3uy/lTxLBF/TzGlGG7utQk3RhkwCPqcjw5DQDfLFnIbV9LwSSGUJ8eBggqd+Igl4vlg2AE9tqzf4ghWTGhCd+wa2pybw5+/Lonhi4sRbyFyW0fcGTcR+yqcjbCpSgTVUt/441MMYnEoV+GeB3OsfqDC/EhdqOchXNoiT5RQ71x2IOCK9uqS4jncL5prrvK7W0rrFaitEC42LCjQ2AEmrVQK3DMZPg1JoSIo6Sj9tYP/e7FVcI942NQNm8U56xnzIcU3gOB1o2M4IC+QiRtggdFOmzmQTk8ne3JXiCdr+27yx7c32XwIrh1Jhnr+TFIkYgelm5P3siKObzE385tAPkaZgH4ibxog",
+      "previous": []
     }
   ]
 }
