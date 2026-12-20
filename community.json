@@ -1,4 +1,25 @@
 {
-  "news": [],
-  "packs": []
+  "news": [
+    {
+      "date": "20.12.2026",
+      "title": "В каталоге появились две серверные сборки",
+      "body": "Откройте «Сборки» → «Серверы» и выберите B.O.P или The Harpy Express: Extended. TMC скачает нужные файлы и проверит их. При первом запуске установится загрузчик. Для подключения введите адрес вашего сервера."
+    }
+  ],
+  "packs": [
+    {
+      "name": "B.O.P",
+      "description": "Minecraft 1.20.1   ·   Forge 47.4.20   ·   38 модов, 5 ресурспаков и 6 шейдеров. Включает официальную версию LR Tactical 0.4.3 с Modrinth.",
+      "sha256": "03612C950FCB9643A58BF3BD22AAAD72376B1C934FE0CC05CAF86BDB5F1EDCC1",
+      "url": "https://raw.githubusercontent.com/minecraft1242/TMC-Launcher/main/packs/BOP-1.0.0.mrpack",
+      "server": ""
+    },
+    {
+      "name": "The Harpy Express: Extended",
+      "description": "Minecraft 1.21.1   ·   Fabric 0.20.1   ·   49 модов и ресурспак Fresh Moves. Устанавливается отдельно от B.O.P.",
+      "sha256": "6270F5E8EE8D70FEF7A4D2BAD779A528311CE0CF33257B4A3CADE5FE95C96802",
+      "url": "https://raw.githubusercontent.com/minecraft1242/TMC-Launcher/main/packs/The-Harpy-Express-Extended-1.0.0.mrpack",
+      "server": ""
+    }
+  ]
 }
