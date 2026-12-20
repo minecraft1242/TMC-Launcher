@@ -26,3 +26,7 @@ TMC starts Minecraft directly after checking authentication and Java Edition own
 TMC offers Modrinth integration and local JAR import. The existing CurseForge connector requires a developer API key. We are seeking approval to provide a project-managed CurseForge integration without exposing a shared key in the desktop app. The integration respects third-party distribution restrictions and directs users to the author page when external downloads are unavailable.
 
 TMC is free to use and has no ads, subscription fees or donations. It is an independent project with no affiliation with Mojang, Microsoft or Overwolf.
+
+### Optional Ely.by editions
+
+The two separate packs marked **Ely.by** include [CustomSkinLoader 14.28](https://modrinth.com/mod/customskinloader/versions) configured to look up in-game names on Ely.by before using the default profile. That service sees requested player names and the requesting client's IP address. Texture URLs returned by third parties may use HTTP. Use these variants only if you accept those requests. Every viewer needs compatible skin settings. These packs do not change game authentication. Both original packs remain available.
